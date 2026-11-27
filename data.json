@@ -1,0 +1,192 @@
+{
+  "transaksi": [
+    {
+      "id": 1,
+      "tanggal": "2026-10-01",
+      "jenis": "Pemasukan",
+      "kategori": "Uang Saku",
+      "keterangan": "Uang saku mingguan",
+      "jumlah": 150000
+    },
+    {
+      "id": 2,
+      "tanggal": "2026-10-03",
+      "jenis": "Pengeluaran",
+      "kategori": "Makanan",
+      "keterangan": "Nasi ayam kantin",
+      "jumlah": 15000
+    },
+    {
+      "id": 3,
+      "tanggal": "2026-10-06",
+      "jenis": "Pengeluaran",
+      "kategori": "Transportasi",
+      "keterangan": "Ongkos angkot seminggu",
+      "jumlah": 30000
+    },
+    {
+      "id": 4,
+      "tanggal": "2026-10-08",
+      "jenis": "Pemasukan",
+      "kategori": "Uang Saku",
+      "keterangan": "Uang saku mingguan",
+      "jumlah": 150000
+    },
+    {
+      "id": 5,
+      "tanggal": "2026-10-12",
+      "jenis": "Pengeluaran",
+      "kategori": "Pendidikan",
+      "keterangan": "Beli buku tulis dan pulpen",
+      "jumlah": 28000
+    },
+    {
+      "id": 6,
+      "tanggal": "2026-10-15",
+      "jenis": "Pemasukan",
+      "kategori": "Uang Saku",
+      "keterangan": "Uang saku mingguan",
+      "jumlah": 150000
+    },
+    {
+      "id": 7,
+      "tanggal": "2026-10-18",
+      "jenis": "Pengeluaran",
+      "kategori": "Hiburan",
+      "keterangan": "Tiket bioskop",
+      "jumlah": 40000
+    },
+    {
+      "id": 8,
+      "tanggal": "2026-10-22",
+      "jenis": "Pemasukan",
+      "kategori": "Uang Saku",
+      "keterangan": "Uang saku mingguan",
+      "jumlah": 150000
+    },
+    {
+      "id": 9,
+      "tanggal": "2026-10-25",
+      "jenis": "Pengeluaran",
+      "kategori": "Pulsa & Internet",
+      "keterangan": "Paket data bulanan",
+      "jumlah": 55000
+    },
+    {
+      "id": 10,
+      "tanggal": "2026-10-29",
+      "jenis": "Pemasukan",
+      "kategori": "Uang Saku",
+      "keterangan": "Uang saku mingguan",
+      "jumlah": 150000
+    },
+    {
+      "id": 11,
+      "tanggal": "2026-11-02",
+      "jenis": "Pengeluaran",
+      "kategori": "Makanan",
+      "keterangan": "Bekal dan jajan kantin",
+      "jumlah": 48000
+    },
+    {
+      "id": 12,
+      "tanggal": "2026-11-05",
+      "jenis": "Pemasukan",
+      "kategori": "Uang Saku",
+      "keterangan": "Uang saku mingguan",
+      "jumlah": 150000
+    },
+    {
+      "id": 13,
+      "tanggal": "2026-11-07",
+      "jenis": "Pengeluaran",
+      "kategori": "Transportasi",
+      "keterangan": "Ojek online ke sekolah",
+      "jumlah": 42000
+    },
+    {
+      "id": 14,
+      "tanggal": "2026-11-10",
+      "jenis": "Pemasukan",
+      "kategori": "Usaha",
+      "keterangan": "Jualan stiker buatan sendiri",
+      "jumlah": 85000
+    },
+    {
+      "id": 15,
+      "tanggal": "2026-11-12",
+      "jenis": "Pemasukan",
+      "kategori": "Uang Saku",
+      "keterangan": "Uang saku mingguan",
+      "jumlah": 150000
+    },
+    {
+      "id": 16,
+      "tanggal": "2026-11-13",
+      "jenis": "Pengeluaran",
+      "kategori": "Hiburan",
+      "keterangan": "Main bareng teman di mal",
+      "jumlah": 90000
+    },
+    {
+      "id": 17,
+      "tanggal": "2026-11-16",
+      "jenis": "Pengeluaran",
+      "kategori": "Makanan",
+      "keterangan": "Traktir teman ulang tahun",
+      "jumlah": 67000
+    },
+    {
+      "id": 18,
+      "tanggal": "2026-11-19",
+      "jenis": "Pemasukan",
+      "kategori": "Uang Saku",
+      "keterangan": "Uang saku mingguan",
+      "jumlah": 150000
+    },
+    {
+      "id": 19,
+      "tanggal": "2026-11-20",
+      "jenis": "Pengeluaran",
+      "kategori": "Pendidikan",
+      "keterangan": "Fotokopi modul ujian",
+      "jumlah": 22000
+    },
+    {
+      "id": 20,
+      "tanggal": "2026-11-23",
+      "jenis": "Pengeluaran",
+      "kategori": "Pulsa & Internet",
+      "keterangan": "Paket data bulanan",
+      "jumlah": 55000
+    },
+    {
+      "id": 21,
+      "tanggal": "2026-11-25",
+      "jenis": "Pengeluaran",
+      "kategori": "Makanan",
+      "keterangan": "Es teh dan bakso",
+      "jumlah": 18000
+    },
+    {
+      "id": 22,
+      "tanggal": "2026-11-26",
+      "jenis": "Pemasukan",
+      "kategori": "Uang Saku",
+      "keterangan": "Uang saku mingguan",
+      "jumlah": 150000
+    }
+  ],
+  "anggaran": {
+    "Makanan": 150000,
+    "Transportasi": 100000,
+    "Pendidikan": 100000,
+    "Hiburan": 75000,
+    "Pulsa & Internet": 60000,
+    "Lainnya": 50000
+  },
+  "target": {
+    "nama": "Sepatu sekolah baru + tas",
+    "nominal": 1500000
+  }
+}
